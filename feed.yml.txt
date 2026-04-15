@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-04-15 12:00">
+  <shop>
+    <name>Ugorenkov Photo</name>
+    <company>Предметный фотограф Москва</company>
+    <url>https://www.ugorenkov.ru</url>
+
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+
+    <categories>
+      <category id="1">Предметная фотосъёмка</category>
+      <category id="2" parentId="1">Маркетплейсы</category>
+      <category id="3" parentId="1">Реклама</category>
+      <category id="4" parentId="1">Каталог</category>
+    </categories>
+
+    <offers>
+
+      <offer id="mp_basic" available="true">
+        <name>Предметная фотосъёмка для маркетплейсов</name>
+        <categoryId>2</categoryId>
+        <url>https://www.ugorenkov.ru</url>
+        <price>2000</price>
+        <currencyId>RUB</currencyId>
+        <service>true</service>
+        <region>Москва</region>
+        <description>
+          Фото товаров для Ozon, Wildberries и Яндекс Маркет.
+          Белый фон, базовая ретушь, до 10 изображений на товар.
+        </description>
+      </offer>
+
+      <offer id="ad_standard" available="true">
+        <name>Рекламная предметная съёмка</name>
+        <categoryId>3</categoryId>
+        <url>https://www.ugorenkov.ru</url>
+        <price>7000</price>
+        <currencyId>RUB</currencyId>
+        <service>true</service>
+        <region>Москва</region>
+        <description>
+          Рекламная съёмка товаров для брендов и интернет-магазинов.
+          Постановочный свет, композиция, серия кадров.
+        </description>
+      </offer>
+
+      <offer id="ad_premium" available="true">
+        <name>Премиальная предметная фотосъёмка</name>
+        <categoryId>3</categoryId>
+        <url>https://www.ugorenkov.ru</url>
+        <price>15000</price>
+        <currencyId>RUB</currencyId>
+        <service>true</service>
+        <region>Москва</region>
+        <description>
+          Премиальные коммерческие съёмки с концепцией и сложным светом.
+          Подходит для брендов и рекламных кампаний.
+        </description>
+      </offer>
+
+      <offer id="catalog" available="true">
+        <name>Каталожная съёмка товаров</name>
+        <categoryId>4</categoryId>
+        <url>https://www.ugorenkov.ru</url>
+        <price>300</price>
+        <currencyId>RUB</currencyId>
+        <service>true</service>
+        <region>Москва</region>
+        <description>
+          Каталожная съёмка на белом фоне.
+          Несколько стандартных ракурсов на товар.
+        </description>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
